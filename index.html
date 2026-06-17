@@ -261,12 +261,11 @@
     <section class="app-section" id="about">
         <div class="max-w-container-max mx-auto px-4 md:px-gutter w-full">
             <div class="flex flex-col md:flex-row items-center gap-5 md:gap-12">
-                <!-- Image: hidden on mobile, visible on tablet+ -->
-                <div class="hidden md:block w-full md:w-1/2 relative flex-shrink-0">
-                    <div class="relative z-10 w-full rounded-[2rem] overflow-hidden shadow-2xl" style="height: clamp(200px, 40vh, 440px);">
+                <!-- Image: visible on all screens -->
+                <div class="w-full md:w-1/2 relative flex-shrink-0">
+                    <div class="relative z-10 w-full rounded-[1.5rem] md:rounded-[2rem] overflow-hidden shadow-xl" style="height: clamp(140px, 28vw, 440px);">
                         <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJStPtizUAOaKJLTMQP_WUQ-rByNJPE3ZTeKa_TGJOXixr3JNcrp2GEj2OXZ3DZJmirUs-sg0Ym0VvD0xvC8yOtTuDaXo1x6MdifutV-jcYJeDxf-Nw7H5bSfrTLeuSjIeXg4w1VS8lrpF_Q-R92GKqUWiJ4UdST18lkKPupTofQeLJwTwkaP4dxCmGD1CP1wFm4fkTWP6_xntasEc36dhQhWLxdOwbJdVFmeRIMWZxjFHDmPqT9-NsMzz-iMFjnJ3-EEU331OTPM"/>
                     </div>
-                    <div class="absolute -top-6 -right-6 w-32 h-32 bg-primary-fixed-dim rounded-full -z-10 opacity-30 blur-2xl"></div>
                 </div>
                 <div class="w-full md:w-1/2 space-y-4 md:space-y-6">
                     <h2 class="font-headline-lg text-2xl md:text-headline-lg text-primary">منزل الطفل الثاني</h2>
@@ -298,47 +297,42 @@
     </section>
 
     <!-- Programs Section -->
-    <section class="app-section bg-surface-container-low/30" id="programs">
-        <div class="max-w-container-max mx-auto px-4 md:px-gutter w-full">
-            <div class="text-center mb-3 md:mb-8">
+    <section class="app-section bg-surface-container-low/30" id="programs" style="align-items: stretch; overflow-y: auto;">
+        <div class="max-w-container-max mx-auto px-4 md:px-gutter w-full flex flex-col" style="padding-top: 4px; padding-bottom: 4px;">
+            <div class="text-center mb-3 md:mb-6 flex-shrink-0">
                 <h2 class="font-headline-lg text-2xl md:text-headline-lg text-primary mb-1 md:mb-2">برامجنا التعليمية</h2>
                 <p class="text-on-surface-variant text-sm md:text-base max-w-2xl mx-auto">صممنا برامجنا بعناية لتناسب كل مرحلة عمرية من نمو طفلك.</p>
             </div>
-            <div class="flex overflow-x-auto gap-3 md:gap-6 pb-2 no-scrollbar snap-x snap-mandatory">
+            <!-- جوال: عمود واحد كامل العرض / ديسكتوب: أفقي -->
+            <div class="grid grid-cols-1 gap-3 md:flex md:flex-row md:overflow-x-auto md:gap-6 md:pb-2 no-scrollbar md:snap-x md:snap-mandatory">
                 <!-- Program 1 -->
-                <div class="min-w-[200px] sm:min-w-[250px] md:min-w-[300px] lg:min-w-[320px] bg-white rounded-[1.5rem] md:rounded-[2rem] p-4 md:p-6 shadow-sm hover:shadow-md transition-all snap-center group flex-shrink-0">
-                    <div class="w-full overflow-hidden rounded-xl md:rounded-2xl mb-3 md:mb-4" style="height: clamp(110px, 18vh, 200px);">
-                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRd-mndu6dPIgsl-BhSOtVI7zE2BFppLxDDNDJ6ydSSPPyio-8awzl5lp-Kve_qGmquE9B79hB0ln7wcy6V118OvdaAOFkxg67hpP_-uqtt4e_G1TzPgcqMOmhY2gIRBlxo2q7SyTbXslyZ-9Mv7XYUiQ9wnuBbRGRC9KIVkP1oTBtCv45nAufLhBxb4dufkn7Dk42ZhrtnUr2rxo4Kyk9orNFMQ-PDduj6L2_WZ6Kjz6AXZQ0nd9txKc-W3NWCTSq_X8YnvoVDmU"/>
+                <div class="w-full md:min-w-[300px] lg:min-w-[320px] md:flex-shrink-0 bg-white rounded-[1.5rem] md:rounded-[2rem] p-4 md:p-6 shadow-sm md:snap-center group flex md:flex-col gap-3 md:gap-0 items-center md:items-stretch">
+                    <div class="w-24 h-20 md:w-full md:h-auto flex-shrink-0 overflow-hidden rounded-xl md:rounded-2xl md:mb-3" style="height: auto;">
+                        <img class="w-full h-full object-cover md:group-hover:scale-105 transition-transform duration-500" style="height: clamp(80px, 20vw, 100px); min-height: 80px;" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRd-mndu6dPIgsl-BhSOtVI7zE2BFppLxDDNDJ6ydSSPPyio-8awzl5lp-Kve_qGmquE9B79hB0ln7wcy6V118OvdaAOFkxg67hpP_-uqtt4e_G1TzPgcqMOmhY2gIRBlxo2q7SyTbXslyZ-9Mv7XYUiQ9wnuBbRGRC9KIVkP1oTBtCv45nAufLhBxb4dufkn7Dk42ZhrtnUr2rxo4Kyk9orNFMQ-PDduj6L2_WZ6Kjz6AXZQ0nd9txKc-W3NWCTSq_X8YnvoVDmU"/>
                     </div>
-                    <h3 class="font-bold text-sm md:text-lg text-primary mb-1">حضانة (Hadhana)</h3>
-                    <p class="text-on-surface-variant text-xs md:text-sm mb-3 md:mb-4">رعاية متخصصة للرضع في بيئة هادئة ومحفزة للحواس.</p>
-                    <div class="flex items-center text-secondary font-bold gap-1 text-xs md:text-sm">
-                        <span>التفاصيل</span>
-                        <span class="material-symbols-outlined" style="font-size:16px">arrow_back</span>
+                    <div class="flex-1">
+                        <h3 class="font-bold text-sm md:text-lg text-primary mb-1">حضانة (Hadhana)</h3>
+                        <p class="text-on-surface-variant text-xs md:text-sm">رعاية متخصصة للرضع في بيئة هادئة ومحفزة للحواس.</p>
                     </div>
                 </div>
                 <!-- Program 2 -->
-                <div class="min-w-[200px] sm:min-w-[250px] md:min-w-[300px] lg:min-w-[320px] bg-white rounded-[1.5rem] md:rounded-[2rem] p-4 md:p-6 shadow-sm hover:shadow-md transition-all snap-center group flex-shrink-0">
-                    <div class="w-full overflow-hidden rounded-xl md:rounded-2xl mb-3 md:mb-4" style="height: clamp(110px, 18vh, 200px);">
-                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCr7pKlavEfn3fRyOH5K0d50OZc5-SleRcE3jmWiv7PaiffLPC_gB8682TIMwLkU5cR8YzTFH9V2KXoFH7mdy050elLuBukFMxDRPNwI3av1kb5iGGPA62zLO_Jc8LHzDCZIPMtlGqFQynFQ1O3ueq8AOm5ZSUysORHqO5xxmZLeulFW31VhcIhp5FrCCrSN4JUd_A3YYvU8PHzS3ZdE3H6TA30Gds35A2w9mZxDLYsOJIMg4d78Ciy2ahpLkOvF2dOrCDep60UCg8"/>
+                <div class="w-full md:min-w-[300px] lg:min-w-[320px] md:flex-shrink-0 bg-white rounded-[1.5rem] md:rounded-[2rem] p-4 md:p-6 shadow-sm md:snap-center group flex md:flex-col gap-3 md:gap-0 items-center md:items-stretch">
+                    <div class="w-24 h-20 flex-shrink-0 overflow-hidden rounded-xl md:rounded-2xl md:mb-3">
+                        <img class="w-full h-full object-cover md:group-hover:scale-105 transition-transform duration-500" style="height: clamp(80px, 20vw, 100px); min-height: 80px;" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCr7pKlavEfn3fRyOH5K0d50OZc5-SleRcE3jmWiv7PaiffLPC_gB8682TIMwLkU5cR8YzTFH9V2KXoFH7mdy050elLuBukFMxDRPNwI3av1kb5iGGPA62zLO_Jc8LHzDCZIPMtlGqFQynFQ1O3ueq8AOm5ZSUysORHqO5xxmZLeulFW31VhcIhp5FrCCrSN4JUd_A3YYvU8PHzS3ZdE3H6TA30Gds35A2w9mZxDLYsOJIMg4d78Ciy2ahpLkOvF2dOrCDep60UCg8"/>
                     </div>
-                    <h3 class="font-bold text-sm md:text-lg text-primary mb-1">روضة (Rawdah)</h3>
-                    <p class="text-on-surface-variant text-xs md:text-sm mb-3 md:mb-4">تنمية مهارات التحدث والاجتماع من خلال اللعب الجماعي.</p>
-                    <div class="flex items-center text-secondary font-bold gap-1 text-xs md:text-sm">
-                        <span>التفاصيل</span>
-                        <span class="material-symbols-outlined" style="font-size:16px">arrow_back</span>
+                    <div class="flex-1">
+                        <h3 class="font-bold text-sm md:text-lg text-primary mb-1">روضة (Rawdah)</h3>
+                        <p class="text-on-surface-variant text-xs md:text-sm">تنمية مهارات التحدث والاجتماع من خلال اللعب الجماعي.</p>
                     </div>
                 </div>
                 <!-- Program 3 -->
-                <div class="min-w-[200px] sm:min-w-[250px] md:min-w-[300px] lg:min-w-[320px] bg-white rounded-[1.5rem] md:rounded-[2rem] p-4 md:p-6 shadow-sm hover:shadow-md transition-all snap-center group flex-shrink-0">
-                    <div class="w-full overflow-hidden rounded-xl md:rounded-2xl mb-3 md:mb-4" style="height: clamp(110px, 18vh, 200px);">
-                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCi74WACmivCjca-4DG9NGlplReRHLJOaa064kgkCrahXlP9zg6_wbl3nX4IZ7ytRLQvXW2gsggBtVuuS98pBR1tGj2XFyu7EDqChYnRE_hx4aGVkA5ea-PwUB4JVbaliSyq8g8MzV12cUhpE8sGcc-ezMGFTsVsBmeAxPcBUxs3b2ebYia82ZlRiEg3Otbr5A535jqezQWM-QIRFfuzji-9f0EstpQR_g7_sLCtUl-qj6BlmA1cSkA00FMjFV9P3xGT2TJYuZaXfc"/>
+                <div class="w-full md:min-w-[300px] lg:min-w-[320px] md:flex-shrink-0 bg-white rounded-[1.5rem] md:rounded-[2rem] p-4 md:p-6 shadow-sm md:snap-center group flex md:flex-col gap-3 md:gap-0 items-center md:items-stretch">
+                    <div class="w-24 h-20 flex-shrink-0 overflow-hidden rounded-xl md:rounded-2xl md:mb-3">
+                        <img class="w-full h-full object-cover md:group-hover:scale-105 transition-transform duration-500" style="height: clamp(80px, 20vw, 100px); min-height: 80px;" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCi74WACmivCjca-4DG9NGlplReRHLJOaa064kgkCrahXlP9zg6_wbl3nX4IZ7ytRLQvXW2gsggBtVuuS98pBR1tGj2XFyu7EDqChYnRE_hx4aGVkA5ea-PwUB4JVbaliSyq8g8MzV12cUhpE8sGcc-ezMGFTsVsBmeAxPcBUxs3b2ebYia82ZlRiEg3Otbr5A535jqezQWM-QIRFfuzji-9f0EstpQR_g7_sLCtUl-qj6BlmA1cSkA00FMjFV9P3xGT2TJYuZaXfc"/>
                     </div>
-                    <h3 class="font-bold text-sm md:text-lg text-primary mb-1">تمهيدي (Tamheedi)</h3>
-                    <p class="text-on-surface-variant text-xs md:text-sm mb-3 md:mb-4">تجهيز الطفل أكاديمياً ونفسياً للمدرسة الابتدائية بكل ثقة.</p>
-                    <div class="flex items-center text-secondary font-bold gap-1 text-xs md:text-sm">
-                        <span>التفاصيل</span>
-                        <span class="material-symbols-outlined" style="font-size:16px">arrow_back</span>
+                    <div class="flex-1">
+                        <h3 class="font-bold text-sm md:text-lg text-primary mb-1">تمهيدي (Tamheedi)</h3>
+                        <p class="text-on-surface-variant text-xs md:text-sm">تجهيز الطفل أكاديمياً ونفسياً للمدرسة الابتدائية بكل ثقة.</p>
                     </div>
                 </div>
             </div>
@@ -382,8 +376,8 @@
     <section class="app-section bg-surface-container-high/20" id="contact">
         <div class="max-w-container-max mx-auto px-4 md:px-gutter w-full">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-12 items-start">
-                <!-- Contact Info: hidden on mobile -->
-                <div class="hidden md:block space-y-8">
+                <!-- Contact Info: visible on all screens -->
+                <div class="space-y-4 md:space-y-8">
                     <div>
                         <h2 class="font-headline-lg text-headline-lg text-primary mb-4">تواصل معنا</h2>
                         <p class="text-on-surface-variant font-body-lg">نحن هنا للإجابة على استفساراتكم وترتيب زيارتكم القادمة.</p>
