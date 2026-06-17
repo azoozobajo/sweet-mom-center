@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>مركز الأم الحنون للتعليم المبكر</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Cairo:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#C2185B",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#FFCC80",
+                        "secondary-container": "#C8E6C9",
+                        "secondary-fixed-dim": "#81C784",
+                        "primary": "#C2185B",
+                        "primary-fixed": "#FFE0EE",
+                        "surface-bright": "#FFFFFF",
+                        "surface-dim": "#F0C8D8",
+                        "on-primary-fixed-variant": "#880E4F",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#FFE0B2",
+                        "surface": "#FFF5F8",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "background": "#FFF5F8",
+                        "on-tertiary-fixed-variant": "#7A3500",
+                        "surface-container": "#FDE8F0",
+                        "surface-container-high": "#FBDDE9",
+                        "outline": "#9E6B7A",
+                        "on-tertiary-container": "#7A3500",
+                        "outline-variant": "#F0C4D4",
+                        "inverse-primary": "#F8BBD9",
+                        "tertiary-container": "#FF9800",
+                        "on-surface": "#1C1014",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#F8D1E3",
+                        "inverse-surface": "#352028",
+                        "on-background": "#1C1014",
+                        "on-secondary-container": "#1B5E35",
+                        "on-error-container": "#93000a",
+                        "surface-variant": "#F5D5E4",
+                        "secondary-fixed": "#C8E6C9",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#1B5E35",
+                        "tertiary": "#E65100",
+                        "on-secondary-fixed": "#00210F",
+                        "surface-container-low": "#FEF0F5",
+                        "on-primary-fixed": "#4A0020",
+                        "secondary": "#2E7D52",
+                        "primary-container": "#F06292",
+                        "primary-fixed-dim": "#F48FB1",
+                        "on-surface-variant": "#5C3A47",
+                        "on-primary-container": "#880E4F",
+                        "inverse-on-surface": "#FFF5F8",
+                        "on-tertiary-fixed": "#3E1500",
+                        "error": "#ba1a1a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "margin-mobile": "20px",
+                        "container-max": "1280px",
+                        "unit": "8px",
+                        "margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Cairo", "Be Vietnam Pro"],
+                        "headline-lg-mobile": ["Cairo", "Be Vietnam Pro"],
+                        "label-sm": ["Cairo", "Plus Jakarta Sans"],
+                        "body-lg": ["Cairo", "Plus Jakarta Sans"],
+                        "body-md": ["Cairo", "Plus Jakarta Sans"],
+                        "title-md": ["Cairo", "Plus Jakarta Sans"],
+                        "display-lg": ["Cairo", "Be Vietnam Pro"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "title-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "display-lg": ["56px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #FFF5F8;
+            background-image: url('bg-mobile.png');
+            background-size: cover;
+            background-position: center bottom;
+            background-repeat: no-repeat;
+            overflow: hidden;
+            height: 100vh;
+            width: 100vw;
+        }
+        @media (min-width: 768px) and (max-width: 1023px) {
+            body {
+                background-image: url('bg-tablet.png');
+            }
+        }
+        @media (min-width: 1024px) {
+            body {
+                background-image: url('bg-desktop.png');
+            }
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .organic-shape-1 {
+            border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        @keyframes floating {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-float {
+            animation: floating 3s ease-in-out infinite;
+        }
+        .app-section {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+            transform: translateY(20px);
+            display: flex;
+            align-items: center;
+            padding-top: 68px;
+            padding-bottom: 62px;
+            overflow: hidden;
+        }
+        @media (min-width: 768px) {
+            .app-section {
+                padding-top: 80px;
+                padding-bottom: 0;
+            }
+        }
+        .app-section.active {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+            z-index: 10;
+        }
+        .nav-link.active {
+            color: #C2185B;
+            border-bottom: 2px solid #C2185B;
+        }
+        .mobile-nav-btn {
+            color: #9E6B7A;
+            transition: color 0.2s;
+            min-width: 52px;
+        }
+        .mobile-nav-btn.active {
+            color: #C2185B;
+        }
+        .mobile-nav-btn.active .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 600, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="font-body-md text-on-surface">
+
+<!-- Top Navigation -->
+<nav class="fixed top-3 left-1/2 -translate-x-1/2 w-[95%] md:w-[90%] rounded-full bg-surface/80 backdrop-blur-xl border border-white/20 shadow-lg shadow-surface-tint/5 z-50 flex justify-between items-center px-4 md:px-8 py-2 md:py-3 max-w-container-max mx-auto">
+    <div class="flex items-center gap-2 cursor-pointer" onclick="switchSection('hero')">
+        <img src="logo.jpg" alt="مركز الأم الحنون" class="h-9 md:h-11 w-auto object-contain rounded-full bg-white p-0.5"/>
+        <div class="flex flex-col leading-tight">
+            <span class="text-primary font-bold text-xs md:text-sm">مركز الأم الحنون</span>
+            <span class="text-on-surface-variant text-[10px] md:text-xs hidden sm:block">للتعليم المبكر</span>
+        </div>
+    </div>
+    <div class="hidden md:flex gap-6 items-center">
+        <button class="nav-link active text-on-surface-variant font-medium hover:text-primary transition-all duration-200 text-base px-2 pb-1" data-section="hero" onclick="switchSection('hero')">الرئيسية</button>
+        <button class="nav-link text-on-surface-variant font-medium hover:text-primary transition-all duration-200 text-base px-2 pb-1" data-section="about" onclick="switchSection('about')">من نحن</button>
+        <button class="nav-link text-on-surface-variant font-medium hover:text-primary transition-all duration-200 text-base px-2 pb-1" data-section="programs" onclick="switchSection('programs')">برامجنا</button>
+        <button class="nav-link text-on-surface-variant font-medium hover:text-primary transition-all duration-200 text-base px-2 pb-1" data-section="daily" onclick="switchSection('daily')">الحياة اليومية</button>
+        <button class="nav-link text-on-surface-variant font-medium hover:text-primary transition-all duration-200 text-base px-2 pb-1" data-section="contact" onclick="switchSection('contact')">تواصل معنا</button>
+    </div>
+    <button class="bg-primary text-on-primary px-3 md:px-6 py-1.5 md:py-2 rounded-full font-bold hover:scale-105 active:scale-95 transition-all duration-200 shadow-lg shadow-surface-tint/20 text-xs md:text-base">
+        سجلي الآن
+    </button>
+</nav>
+
+<!-- Main Container -->
+<main class="relative h-screen w-full overflow-hidden">
+
+    <!-- Hero Section -->
+    <section class="app-section active" id="hero">
+        <div class="max-w-container-max mx-auto px-4 md:px-gutter grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-8 items-center w-full pt-5 md:pt-8 pb-3 md:pb-4">
+            <div class="space-y-3 md:space-y-6">
+                <div class="inline-block px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-xs md:text-label-sm">
+                    مرحباً بكم في مركز الأم الحنون
+                </div>
+                <h1 class="font-display-lg text-[1.85rem] sm:text-4xl md:text-5xl lg:text-display-lg text-primary leading-tight">
+                    بيئة آمنة يكبر فيها طفلك <span class="text-secondary">بثقة</span>
+                </h1>
+                <p class="text-sm md:text-body-lg text-on-surface-variant max-w-lg hidden sm:block leading-relaxed">
+                    نقدم رحلة تعليمية ملهمة تمزج بين اللعب والاكتشاف، حيث نعتني بكل تفاصيل نمو طفلك في جو من المحبة والأمان.
+                </p>
+                <p class="text-sm text-on-surface-variant sm:hidden leading-relaxed">
+                    رحلة تعليمية تجمع بين اللعب والاكتشاف في جو المحبة.
+                </p>
+                <div class="flex flex-wrap gap-2 md:gap-4 pt-1 md:pt-4">
+                    <button class="bg-primary text-on-primary px-5 md:px-8 py-2 md:py-3 rounded-full font-bold text-sm md:text-title-md hover:scale-105 transition-all shadow-xl shadow-primary/20" onclick="switchSection('contact')">
+                        احجزي زيارة
+                    </button>
+                    <button class="glass-card text-primary px-5 md:px-8 py-2 md:py-3 rounded-full font-bold text-sm md:text-title-md hover:bg-white/40 transition-all border border-primary/20" onclick="switchSection('programs')">
+                        استكشف برامجنا
+                    </button>
+                </div>
+            </div>
+            <!-- الصورة: تظهر على الجوال والتابلت والديسكتوب -->
+            <div class="relative flex justify-center p-2 md:p-4">
+                <div class="relative organic-shape-1 overflow-hidden shadow-2xl border-4 md:border-8 border-white/50"
+                     style="width: clamp(130px, 33vw, 390px); height: clamp(130px, 33vw, 390px);">
+                    <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUXh6Sgcn9ep4bDtDwVPZZHB2uyuLgY5KDuHx9s2f8GrxgEqYWlMutec8corZuzybgKyC11Ilxa9zhx6tExH2NKItKuBnCcxL94hmmhaIu1XKKD4Iow9Ruv6Y5YKRgNoq7BfrdD2DmLlFUKHAFp63Qw3KCh8Zdfy2K_owzKWV-L9HGbwx1Ad-URtpwB7jw5OJkm2ksLtIUN3S7cuHzblFmSVH1vug3UOoV3MKRtd3er6hEJ6wTUExKfZr2BlTn_z814cM9OOMsJx0"/>
+                </div>
+                <div class="absolute -bottom-2 -left-2 md:-left-4 glass-card p-2 md:p-3 rounded-[1.5rem] shadow-xl animate-float">
+                    <div class="flex items-center gap-2">
+                        <div class="w-8 h-8 md:w-9 md:h-9 bg-tertiary-container rounded-full flex items-center justify-center flex-shrink-0">
+                            <span class="material-symbols-outlined text-white" style="font-size:16px">child_care</span>
+                        </div>
+                        <div>
+                            <div class="font-bold text-primary text-xs">رعاية متميزة</div>
+                            <div class="text-[10px] text-on-surface-variant">لطفلك من سن 3 أشهر</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="app-section" id="about">
+        <div class="max-w-container-max mx-auto px-4 md:px-gutter w-full">
+            <div class="flex flex-col md:flex-row items-center gap-5 md:gap-12">
+                <!-- Image: hidden on mobile, visible on tablet+ -->
+                <div class="hidden md:block w-full md:w-1/2 relative flex-shrink-0">
+                    <div class="relative z-10 w-full rounded-[2rem] overflow-hidden shadow-2xl" style="height: clamp(200px, 40vh, 440px);">
+                        <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJStPtizUAOaKJLTMQP_WUQ-rByNJPE3ZTeKa_TGJOXixr3JNcrp2GEj2OXZ3DZJmirUs-sg0Ym0VvD0xvC8yOtTuDaXo1x6MdifutV-jcYJeDxf-Nw7H5bSfrTLeuSjIeXg4w1VS8lrpF_Q-R92GKqUWiJ4UdST18lkKPupTofQeLJwTwkaP4dxCmGD1CP1wFm4fkTWP6_xntasEc36dhQhWLxdOwbJdVFmeRIMWZxjFHDmPqT9-NsMzz-iMFjnJ3-EEU331OTPM"/>
+                    </div>
+                    <div class="absolute -top-6 -right-6 w-32 h-32 bg-primary-fixed-dim rounded-full -z-10 opacity-30 blur-2xl"></div>
+                </div>
+                <div class="w-full md:w-1/2 space-y-4 md:space-y-6">
+                    <h2 class="font-headline-lg text-2xl md:text-headline-lg text-primary">منزل الطفل الثاني</h2>
+                    <p class="text-sm md:text-body-lg text-on-surface-variant leading-relaxed">
+                        في "مركز الأم الحنون"، نؤمن أن التعليم لا يقتصر على الكتب، بل هو رحلة عاطفية وإبداعية. نحن نوفر مساحة يشعر فيها الأطفال بالحب والقبول، مما يجعل انتقالهم تجربة سعيدة.
+                    </p>
+                    <div class="grid grid-cols-2 gap-3 md:gap-4">
+                        <div class="p-3 md:p-4 bg-white/50 rounded-2xl border border-white">
+                            <div class="text-2xl md:text-3xl font-bold text-secondary mb-0.5">+10</div>
+                            <div class="text-on-surface-variant text-xs md:text-sm">سنوات خبرة</div>
+                        </div>
+                        <div class="p-3 md:p-4 bg-white/50 rounded-2xl border border-white">
+                            <div class="text-2xl md:text-3xl font-bold text-primary mb-0.5">500</div>
+                            <div class="text-on-surface-variant text-xs md:text-sm">طفل متخرج</div>
+                        </div>
+                        <div class="p-3 md:p-4 bg-white/50 rounded-2xl border border-white">
+                            <div class="text-2xl md:text-3xl font-bold text-tertiary mb-0.5">15</div>
+                            <div class="text-on-surface-variant text-xs md:text-sm">معلمة متخصصة</div>
+                        </div>
+                        <div class="p-3 md:p-4 bg-white/50 rounded-2xl border border-white">
+                            <div class="text-xl md:text-2xl font-bold text-secondary mb-0.5">1 - 6</div>
+                            <div class="text-on-surface-variant text-xs md:text-sm">الفئة العمرية</div>
+                            <div class="text-on-surface-variant text-[10px]">سنوات</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="app-section bg-surface-container-low/30" id="programs">
+        <div class="max-w-container-max mx-auto px-4 md:px-gutter w-full">
+            <div class="text-center mb-3 md:mb-8">
+                <h2 class="font-headline-lg text-2xl md:text-headline-lg text-primary mb-1 md:mb-2">برامجنا التعليمية</h2>
+                <p class="text-on-surface-variant text-sm md:text-base max-w-2xl mx-auto">صممنا برامجنا بعناية لتناسب كل مرحلة عمرية من نمو طفلك.</p>
+            </div>
+            <div class="flex overflow-x-auto gap-3 md:gap-6 pb-2 no-scrollbar snap-x snap-mandatory">
+                <!-- Program 1 -->
+                <div class="min-w-[200px] sm:min-w-[250px] md:min-w-[300px] lg:min-w-[320px] bg-white rounded-[1.5rem] md:rounded-[2rem] p-4 md:p-6 shadow-sm hover:shadow-md transition-all snap-center group flex-shrink-0">
+                    <div class="w-full overflow-hidden rounded-xl md:rounded-2xl mb-3 md:mb-4" style="height: clamp(110px, 18vh, 200px);">
+                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRd-mndu6dPIgsl-BhSOtVI7zE2BFppLxDDNDJ6ydSSPPyio-8awzl5lp-Kve_qGmquE9B79hB0ln7wcy6V118OvdaAOFkxg67hpP_-uqtt4e_G1TzPgcqMOmhY2gIRBlxo2q7SyTbXslyZ-9Mv7XYUiQ9wnuBbRGRC9KIVkP1oTBtCv45nAufLhBxb4dufkn7Dk42ZhrtnUr2rxo4Kyk9orNFMQ-PDduj6L2_WZ6Kjz6AXZQ0nd9txKc-W3NWCTSq_X8YnvoVDmU"/>
+                    </div>
+                    <h3 class="font-bold text-sm md:text-lg text-primary mb-1">حضانة (Hadhana)</h3>
+                    <p class="text-on-surface-variant text-xs md:text-sm mb-3 md:mb-4">رعاية متخصصة للرضع في بيئة هادئة ومحفزة للحواس.</p>
+                    <div class="flex items-center text-secondary font-bold gap-1 text-xs md:text-sm">
+                        <span>التفاصيل</span>
+                        <span class="material-symbols-outlined" style="font-size:16px">arrow_back</span>
+                    </div>
+                </div>
+                <!-- Program 2 -->
+                <div class="min-w-[200px] sm:min-w-[250px] md:min-w-[300px] lg:min-w-[320px] bg-white rounded-[1.5rem] md:rounded-[2rem] p-4 md:p-6 shadow-sm hover:shadow-md transition-all snap-center group flex-shrink-0">
+                    <div class="w-full overflow-hidden rounded-xl md:rounded-2xl mb-3 md:mb-4" style="height: clamp(110px, 18vh, 200px);">
+                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCr7pKlavEfn3fRyOH5K0d50OZc5-SleRcE3jmWiv7PaiffLPC_gB8682TIMwLkU5cR8YzTFH9V2KXoFH7mdy050elLuBukFMxDRPNwI3av1kb5iGGPA62zLO_Jc8LHzDCZIPMtlGqFQynFQ1O3ueq8AOm5ZSUysORHqO5xxmZLeulFW31VhcIhp5FrCCrSN4JUd_A3YYvU8PHzS3ZdE3H6TA30Gds35A2w9mZxDLYsOJIMg4d78Ciy2ahpLkOvF2dOrCDep60UCg8"/>
+                    </div>
+                    <h3 class="font-bold text-sm md:text-lg text-primary mb-1">روضة (Rawdah)</h3>
+                    <p class="text-on-surface-variant text-xs md:text-sm mb-3 md:mb-4">تنمية مهارات التحدث والاجتماع من خلال اللعب الجماعي.</p>
+                    <div class="flex items-center text-secondary font-bold gap-1 text-xs md:text-sm">
+                        <span>التفاصيل</span>
+                        <span class="material-symbols-outlined" style="font-size:16px">arrow_back</span>
+                    </div>
+                </div>
+                <!-- Program 3 -->
+                <div class="min-w-[200px] sm:min-w-[250px] md:min-w-[300px] lg:min-w-[320px] bg-white rounded-[1.5rem] md:rounded-[2rem] p-4 md:p-6 shadow-sm hover:shadow-md transition-all snap-center group flex-shrink-0">
+                    <div class="w-full overflow-hidden rounded-xl md:rounded-2xl mb-3 md:mb-4" style="height: clamp(110px, 18vh, 200px);">
+                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCi74WACmivCjca-4DG9NGlplReRHLJOaa064kgkCrahXlP9zg6_wbl3nX4IZ7ytRLQvXW2gsggBtVuuS98pBR1tGj2XFyu7EDqChYnRE_hx4aGVkA5ea-PwUB4JVbaliSyq8g8MzV12cUhpE8sGcc-ezMGFTsVsBmeAxPcBUxs3b2ebYia82ZlRiEg3Otbr5A535jqezQWM-QIRFfuzji-9f0EstpQR_g7_sLCtUl-qj6BlmA1cSkA00FMjFV9P3xGT2TJYuZaXfc"/>
+                    </div>
+                    <h3 class="font-bold text-sm md:text-lg text-primary mb-1">تمهيدي (Tamheedi)</h3>
+                    <p class="text-on-surface-variant text-xs md:text-sm mb-3 md:mb-4">تجهيز الطفل أكاديمياً ونفسياً للمدرسة الابتدائية بكل ثقة.</p>
+                    <div class="flex items-center text-secondary font-bold gap-1 text-xs md:text-sm">
+                        <span>التفاصيل</span>
+                        <span class="material-symbols-outlined" style="font-size:16px">arrow_back</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daily Life Section -->
+    <section class="app-section" id="daily">
+        <div class="max-w-container-max mx-auto px-4 md:px-gutter w-full">
+            <div class="text-center mb-4 md:mb-10">
+                <h2 class="font-headline-lg text-2xl md:text-headline-lg text-primary mb-1 md:mb-2">الحياة اليومية في براعمنا</h2>
+                <p class="text-on-surface-variant text-sm md:text-base">نهتم بأدق التفاصيل لضمان يوم مليء بالسعادة والنشاط.</p>
+            </div>
+            <div class="grid grid-cols-3 gap-3 md:gap-8">
+                <div class="flex flex-col items-center text-center p-3 md:p-6 glass-card rounded-[1.5rem] md:rounded-[2rem]">
+                    <div class="w-10 h-10 md:w-16 md:h-16 bg-secondary-container rounded-full flex items-center justify-center mb-2 md:mb-4">
+                        <span class="material-symbols-outlined text-secondary" style="font-size: clamp(18px, 3vw, 30px)">verified_user</span>
+                    </div>
+                    <h3 class="font-bold text-xs md:text-base text-primary mb-1 md:mb-2">بيئة آمنة</h3>
+                    <p class="text-xs text-on-surface-variant hidden sm:block">مراقبة مستمرة ومعايير سلامة عالمية.</p>
+                </div>
+                <div class="flex flex-col items-center text-center p-3 md:p-6 glass-card rounded-[1.5rem] md:rounded-[2rem]">
+                    <div class="w-10 h-10 md:w-16 md:h-16 bg-primary-fixed rounded-full flex items-center justify-center mb-2 md:mb-4">
+                        <span class="material-symbols-outlined text-primary" style="font-size: clamp(18px, 3vw, 30px)">restaurant</span>
+                    </div>
+                    <h3 class="font-bold text-xs md:text-base text-primary mb-1 md:mb-2">وجبات صحية</h3>
+                    <p class="text-xs text-on-surface-variant hidden sm:block">نظام غذائي متوازن يشرف عليه مختصون.</p>
+                </div>
+                <div class="flex flex-col items-center text-center p-3 md:p-6 glass-card rounded-[1.5rem] md:rounded-[2rem]">
+                    <div class="w-10 h-10 md:w-16 md:h-16 bg-tertiary-fixed rounded-full flex items-center justify-center mb-2 md:mb-4">
+                        <span class="material-symbols-outlined text-tertiary" style="font-size: clamp(18px, 3vw, 30px)">calendar_today</span>
+                    </div>
+                    <h3 class="font-bold text-xs md:text-base text-primary mb-1 md:mb-2">متابعة يومية</h3>
+                    <p class="text-xs text-on-surface-variant hidden sm:block">تقارير دورية عبر التطبيق الخاص بنا.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="app-section bg-surface-container-high/20" id="contact">
+        <div class="max-w-container-max mx-auto px-4 md:px-gutter w-full">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-12 items-start">
+                <!-- Contact Info: hidden on mobile -->
+                <div class="hidden md:block space-y-8">
+                    <div>
+                        <h2 class="font-headline-lg text-headline-lg text-primary mb-4">تواصل معنا</h2>
+                        <p class="text-on-surface-variant font-body-lg">نحن هنا للإجابة على استفساراتكم وترتيب زيارتكم القادمة.</p>
+                    </div>
+                    <!-- All contact icons in one flex row -->
+                    <div class="flex flex-wrap gap-3">
+                        <a href="https://maps.app.goo.gl/55hoX9UsQ5birMom8" target="_blank" title="الموقع على الخريطة" class="flex items-center justify-center w-14 h-14 rounded-2xl border border-white hover:scale-110 transition-all shadow-sm bg-primary/10 text-primary">
+                            <span class="material-symbols-outlined" style="font-size:26px">location_on</span>
+                        </a>
+                        <a href="tel:+966562356957" title="اتصل بنا" class="flex items-center justify-center w-14 h-14 rounded-2xl border border-white hover:scale-110 transition-all shadow-sm bg-secondary/10 text-secondary">
+                            <span class="material-symbols-outlined" style="font-size:26px">call</span>
+                        </a>
+                        <a href="https://wa.me/966562356957" target="_blank" title="واتساب" class="flex items-center justify-center w-14 h-14 rounded-2xl border border-white hover:scale-110 transition-all shadow-sm" style="background:#25D366">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" class="w-6 h-6"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        </a>
+                        <a href="https://www.instagram.com/sweetmomcenter" target="_blank" title="انستقرام" class="flex items-center justify-center w-14 h-14 rounded-2xl border border-white hover:scale-110 transition-all shadow-sm" style="background: linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" class="w-6 h-6"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        </a>
+                        <a href="https://www.tiktok.com/@sweetmomcenter" target="_blank" title="تيك توك" class="flex items-center justify-center w-14 h-14 rounded-2xl border border-white hover:scale-110 transition-all shadow-sm bg-black">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" class="w-6 h-6"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.75a4.85 4.85 0 01-1.01-.06z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <!-- Form -->
+                <div>
+                    <h2 class="font-bold text-xl text-primary mb-3 md:hidden">تواصل معنا</h2>
+                    <div class="glass-card p-4 md:p-8 rounded-[1.75rem] md:rounded-[2.5rem] border border-white shadow-xl">
+                        <h3 class="font-bold text-sm md:text-base text-primary mb-3 md:mb-6">احجز موعداً للزيارة</h3>
+                        <form class="space-y-2.5 md:space-y-4" onsubmit="return false">
+                            <div>
+                                <label class="text-xs md:text-sm font-medium text-on-surface-variant">الاسم الكامل</label>
+                                <input class="w-full bg-white/50 border-none rounded-xl px-3 md:px-4 py-2 md:py-3 text-sm focus:ring-2 focus:ring-primary mt-1 block" placeholder="اسم الأم / الأب" type="text"/>
+                            </div>
+                            <div>
+                                <label class="text-xs md:text-sm font-medium text-on-surface-variant">رقم الجوال</label>
+                                <input class="w-full bg-white/50 border-none rounded-xl px-3 md:px-4 py-2 md:py-3 text-sm focus:ring-2 focus:ring-primary mt-1 block" placeholder="05xxxxxxxx" type="tel"/>
+                            </div>
+                            <div>
+                                <label class="text-xs md:text-sm font-medium text-on-surface-variant">الرسالة</label>
+                                <textarea class="w-full bg-white/50 border-none rounded-xl px-3 md:px-4 py-2 md:py-3 text-sm focus:ring-2 focus:ring-primary mt-1 block" placeholder="كيف يمكننا مساعدتك؟" rows="2"></textarea>
+                            </div>
+                            <button class="w-full bg-primary text-on-primary py-2.5 md:py-4 rounded-xl font-bold shadow-lg text-sm md:text-base hover:shadow-primary/20 transition-all">إرسال الطلب</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- Mobile Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 right-0 md:hidden bg-surface/95 backdrop-blur-xl border-t border-white/30 flex justify-around items-center py-2 z-50" style="padding-bottom: max(8px, env(safe-area-inset-bottom, 8px));">
+    <button onclick="switchSection('hero')" class="mobile-nav-btn active flex flex-col items-center gap-0.5 px-2 py-1" data-section="hero">
+        <span class="material-symbols-outlined" style="font-size:22px">home</span>
+        <span class="text-[10px] font-medium">الرئيسية</span>
+    </button>
+    <button onclick="switchSection('about')" class="mobile-nav-btn flex flex-col items-center gap-0.5 px-2 py-1" data-section="about">
+        <span class="material-symbols-outlined" style="font-size:22px">info</span>
+        <span class="text-[10px] font-medium">من نحن</span>
+    </button>
+    <button onclick="switchSection('programs')" class="mobile-nav-btn flex flex-col items-center gap-0.5 px-2 py-1" data-section="programs">
+        <span class="material-symbols-outlined" style="font-size:22px">school</span>
+        <span class="text-[10px] font-medium">برامجنا</span>
+    </button>
+    <button onclick="switchSection('daily')" class="mobile-nav-btn flex flex-col items-center gap-0.5 px-2 py-1" data-section="daily">
+        <span class="material-symbols-outlined" style="font-size:22px">wb_sunny</span>
+        <span class="text-[10px] font-medium">يومياتنا</span>
+    </button>
+    <button onclick="switchSection('contact')" class="mobile-nav-btn flex flex-col items-center gap-0.5 px-2 py-1" data-section="contact">
+        <span class="material-symbols-outlined" style="font-size:22px">mail</span>
+        <span class="text-[10px] font-medium">تواصل</span>
+    </button>
+</nav>
+
+<!-- Floating WhatsApp Button (mobile only - above bottom nav) -->
+<a href="https://wa.me/966562356957" target="_blank" class="md:hidden fixed right-4 text-white w-11 h-11 rounded-full shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all z-40" style="bottom: calc(62px + max(8px, env(safe-area-inset-bottom, 8px))); background:#25D366;">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" class="w-5 h-5"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+<!-- Floating WhatsApp Button (desktop only) -->
+<a href="https://wa.me/966562356957" target="_blank" class="hidden md:flex fixed bottom-6 right-6 text-white w-14 h-14 rounded-full shadow-2xl items-center justify-center hover:scale-110 active:scale-95 transition-all z-40" style="background:#25D366;">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white" class="w-7 h-7"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+        function switchSection(sectionId) {
+            const sections = document.querySelectorAll('.app-section');
+            sections.forEach(section => { section.classList.remove('active'); });
+
+            const activeSection = document.getElementById(sectionId);
+            if (activeSection) { activeSection.classList.add('active'); }
+
+            const navLinks = document.querySelectorAll('.nav-link');
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('data-section') === sectionId) {
+                    link.classList.add('active');
+                }
+            });
+
+            const mobileNavBtns = document.querySelectorAll('.mobile-nav-btn');
+            mobileNavBtns.forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.getAttribute('data-section') === sectionId) {
+                    btn.classList.add('active');
+                }
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const hash = window.location.hash.replace('#', '');
+            if (hash && document.getElementById(hash)) {
+                switchSection(hash);
+            }
+        });
+    </script>
+
+<!-- Powered by Mnasaat Badge -->
+<a href="https://mnasaat.com" target="_blank" rel="noopener"
+   class="fixed z-40 flex items-center gap-1.5 bg-white/80 backdrop-blur-sm rounded-full shadow-md hover:shadow-lg transition-all hover:scale-105"
+   style="bottom: 72px; left: 12px; padding: 4px 10px 4px 8px; text-decoration: none;">
+    <span style="font-size: 10px; color: #666; font-family: Arial, sans-serif; white-space: nowrap;">by</span>
+    <img src="mnasaat-logo.svg" alt="منصات" style="height: 26px; width: auto; display: block;"/>
+</a>
+<style>
+@media (min-width: 768px) {
+    a[href="https://mnasaat.com"] { bottom: 14px !important; }
+}
+</style>
+
+</body></html>
